@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Sorry Virtii 💖</title>
+
+<style>
+
+  body {
+
+    margin: 0;
+
+    font-family: 'Poppins', sans-serif;
+
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+
+    overflow: hidden;
+
+    text-align: center;
+
+    color: white;
+
+  }
+
+  .container {
+
+    position: relative;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    padding: 20px;
+
+  }
+
+  h1 {
+
+    font-size: 2.8em;
+
+    animation: float 2s ease-in-out infinite alternate;
+
+  }
+
+  .photo {
+
+    width: 220px;
+
+    height: 220px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 5px solid white;
+
+    margin: 20px 0;
+
+    box-shadow: 0 0 20px rgba(255,255,255,0.6);
+
+  }
+
+  p {
+
+    font-size: 1.2em;
+
+    max-width: 500px;
+
+    margin: 10px auto;
+
+  }
+
+  button {
+
+    padding: 12px 25px;
+
+    font-size: 1.1em;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: white;
+
+    color: #ff4d6d;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+  }
+
+  button:hover {
+
+    background: #ff4d6d;
+
+    color: white;
+
+  }
+
+  #msg {
+
+    display: none;
+
+    margin-top: 20px;
+
+    font-size: 1.4em;
+
+  }
+
+  @keyframes float {
+
+    from { transform: translateY(0); }
+
+    to { transform: translateY(-12px); }
+
+  }
+
+  .heart {
+
+    position: absolute;
+
+    color: rgba(255,255,255,0.7);
+
+    animation: rise 5s linear infinite;
+
+  }
+
+  @keyframes rise {
+
+    from {
+
+      transform: translateY(100vh);
+
+      opacity: 1;
+
+    }
+
+    to {
+
+      transform: translateY(-10vh);
+
+      opacity: 0;
+
+    }
+
+  }
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>I'm Sorry Virtii 🥺💖</h1>
+
+  <img src="photo.jpg" class="photo">
+
+  <p>
+
+    Hey Virtii… I know I messed up, and I’m really sorry.  
+
+    You’re not just my best friend, you’re my favorite person.
+
+  </p>
+
+  <p>
+
+    Things don’t feel the same without you.  
+
+    I miss our stupid selfies, our laughs, and just being *us*.
+
+  </p>
+
+  <p>
+
+    I promise I’ll do better, Kiaan 🤞  
+
+    Just please don’t stay mad for too long… I miss you 💔
+
+  </p>
+
+  <button onclick="forgive()">Forgive me? 🥺</button>
+
+  <div id="msg">
+
+    YAYYY 😭💖 Thank you Virtii!!  
+
+    Besties forever 🫶 — Kiaan
+
+  </div>
+
+</div>
+
+<audio autoplay loop>
+
+  <source src="https://www.bensound.com/bensound-music/bensound-love.mp3">
+
+</audio>
+
+<script>
+
+  function forgive() {
+
+    document.getElementById("msg").style.display = "block";
+
+  }
+
+  function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.classList.add("heart");
+
+    heart.innerHTML = "💖";
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 5000);
+
+  }
+
+  setInterval(createHeart, 300);
+
+</script>
+
+</body>
+
+</html>
